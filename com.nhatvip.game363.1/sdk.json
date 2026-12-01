@@ -24,5 +24,9 @@
     "tiktokAppId": "7646260935610368021",
     "accessToken": "TTmweCp59ni466UcYDMjrJNj7OXd3Mmw",
     "debugModeEnabled": false
+  },
+  "tenjin": {
+    "sdkKey": "HHNAPGUEQESGEOW5EBZDVB9J8AKUUXWP",
+    "debugLogs": true
   }
 }
