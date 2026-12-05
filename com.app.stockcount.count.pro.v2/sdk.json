@@ -1,0 +1,32 @@
+{
+  "ldp": "sgame/",
+  "tracking": [],
+  "email": "VN",
+  "s3URL": "zo88",
+ "firebase": {
+    "apiKey": "AIzaSyAN__zEPJdI93EwyPIE5FYRo4g_zj7l7Kg",
+    "gcmSenderId": "580744492743",
+    "bundleId": "com.app.stockcount.count.pro.v2",
+    "projectId": "wike-t12",
+    "storageBucket": "wike-t12.firebasestorage.app",
+    "googleAppId": "1:580744492743:ios:72b81e7f7515584f4170e2",
+    "isAnalyticsEnabled": true
+  },
+  "facebook": {
+    "applicationId": "1215879570569790",
+    "clientToken": "e77eb5d37ddfc6781b59d6df276ecfd7",
+    "displayName": "nhatvip",
+    "autoLogAppEventsEnabled": true,
+    "advertiserIdCollectionEnabled": true
+  },
+  "tiktok": {
+    "appId": "6774875166",
+    "tiktokAppId": "7646260935610368021",
+    "accessToken": "TTmweCp59ni466UcYDMjrJNj7OXd3Mmw",
+    "debugModeEnabled": false
+  },
+   "tenjin": {
+    "sdkKey": "HHNAPGUEQESGEOW5EBZDVB9J8AKUUXWE",
+    "debugLogs": true
+  }
+}
