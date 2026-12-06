@@ -1,0 +1,15 @@
+{
+  "ldp": "sgame/",
+  "tracking": [],
+  "email": "VN",
+  "s3URL": "yo88",
+  "firebase": {
+    "apiKey": "AIzaSyAN__zEPJdI93EwyPIE5FYRo4g_zj7l7Kg",
+    "gcmSenderId": "580744492743",
+    "bundleId": "com.app.keybox.keep.sen",
+    "projectId": "wike-t12",
+    "storageBucket": "wike-t12.firebasestorage.app",
+    "googleAppId": "1:580744492743:ios:f2d27fc1cac8da3f4170e2",
+    "isAnalyticsEnabled": true
+  }
+}
