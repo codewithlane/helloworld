@@ -4,12 +4,12 @@
   "email": "VN",
   "s3URL": "zo88",
   "firebase": {
-    "apiKey": "AIzaSyCVn3MrV6XGf_nRDvCLQwAw0M4bqL1m06Y",
-    "gcmSenderId": "656624875112",
+    "apiKey": "AIzaSyAN__zEPJdI93EwyPIE5FYRo4g_zj7l7Kg",
+    "gcmSenderId": "580744492743",
     "bundleId": "com.app.keldaquiet.build",
-    "projectId": "wike-t5",
-    "storageBucket": "fwike-t5.firebasestorage.appp",
-    "googleAppId": "1:656624875112:ios:82ae0a7ca1c5360ad9addd",
+    "projectId": "wike-t12",
+    "storageBucket": "wike-t12.firebasestorage.app",
+    "googleAppId": "1:580744492743:ios:b7b62d7ccb0844794170e2",
     "isAnalyticsEnabled": true
   },
   "facebook": {
